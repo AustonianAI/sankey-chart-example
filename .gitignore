@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# Exclude non-sankey project files
+Balance Sheet and Ratios.pdf
+CFP101 Presentation Draft*
+DRAFT*
+Screenshot*
+Targa Capital Management*
+*.zip
